@@ -23,19 +23,20 @@ public class ClassOne {
 	@Test
 	public void testOneB() throws Throwable
 	{
-		
+		System.out.println("testone of classoneA is executed");
+
 	}
 	
 	@Test
 	public void testOneC() throws Throwable
 	{
-		
+		System.out.println("testone of classoneA is executed")
 	}
 	
 	@Test
 	public void testOneD() throws Throwable
 	{
-		
+		System.out.println("testone of classoneA is executed")
 	}
 
 }
